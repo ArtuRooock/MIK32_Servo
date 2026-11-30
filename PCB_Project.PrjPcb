@@ -233,7 +233,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=AHQNXMSG
 
 [Document12]
 DocumentPath=Silovaya.SchDoc
@@ -253,6 +253,23 @@ GenerateClassCluster=0
 DocumentUniqueId=AOUWEHEO
 
 [Document13]
+DocumentPath=Silovaya2.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=INQHINVF
+
+[Document14]
 DocumentPath=mik[1].SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -268,6 +285,23 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=VHNOIGDB
+
+[Document15]
+DocumentPath=mik[2].SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=GKSAAZPY
 
 [GeneratedDocument1]
 DocumentPath=Project Outputs for PCB_Project\odb\steps\pcb\layers\comp_+_bot\components
